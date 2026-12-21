@@ -32,7 +32,7 @@ const Jobs: Job[] = [
     companyName: `Zimute Media Inc`,
     location: `New York`,
     date: `2018 — 2022`,
-    link: `http://zimute.com/`,
+    link: `https://zimutemedia.com/`,
   },
   {
     title: `Full Stack Web Engineer`,
